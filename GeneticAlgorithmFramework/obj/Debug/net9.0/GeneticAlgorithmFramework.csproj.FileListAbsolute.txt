@@ -1,0 +1,11 @@
+C:\Users\cristopher.angulo\source\repos\GeneticAlgorithm\GeneticAlgorithmFramework\bin\Debug\net9.0\GeneticAlgorithmFramework.deps.json
+C:\Users\cristopher.angulo\source\repos\GeneticAlgorithm\GeneticAlgorithmFramework\bin\Debug\net9.0\GeneticAlgorithmFramework.dll
+C:\Users\cristopher.angulo\source\repos\GeneticAlgorithm\GeneticAlgorithmFramework\bin\Debug\net9.0\GeneticAlgorithmFramework.pdb
+C:\Users\cristopher.angulo\source\repos\GeneticAlgorithm\GeneticAlgorithmFramework\obj\Debug\net9.0\GeneticAlgorithmFramework.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\cristopher.angulo\source\repos\GeneticAlgorithm\GeneticAlgorithmFramework\obj\Debug\net9.0\GeneticAlgorithmFramework.AssemblyInfoInputs.cache
+C:\Users\cristopher.angulo\source\repos\GeneticAlgorithm\GeneticAlgorithmFramework\obj\Debug\net9.0\GeneticAlgorithmFramework.AssemblyInfo.cs
+C:\Users\cristopher.angulo\source\repos\GeneticAlgorithm\GeneticAlgorithmFramework\obj\Debug\net9.0\GeneticAlgorithmFramework.csproj.CoreCompileInputs.cache
+C:\Users\cristopher.angulo\source\repos\GeneticAlgorithm\GeneticAlgorithmFramework\obj\Debug\net9.0\GeneticAlgorithmFramework.dll
+C:\Users\cristopher.angulo\source\repos\GeneticAlgorithm\GeneticAlgorithmFramework\obj\Debug\net9.0\refint\GeneticAlgorithmFramework.dll
+C:\Users\cristopher.angulo\source\repos\GeneticAlgorithm\GeneticAlgorithmFramework\obj\Debug\net9.0\GeneticAlgorithmFramework.pdb
+C:\Users\cristopher.angulo\source\repos\GeneticAlgorithm\GeneticAlgorithmFramework\obj\Debug\net9.0\ref\GeneticAlgorithmFramework.dll

@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "ArI/JbGl/CM=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\cristopher.angulo\\source\\repos\\GeneticAlgorithm\\GeneticAlgorithm\\GeneticAlgorithm.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\cristopher.angulo\\.nuget\\packages\\microsoft.visualstudio.azure.containers.tools.targets\\1.21.2\\microsoft.visualstudio.azure.containers.tools.targets.1.21.2.nupkg.sha512"
+  ],
+  "logs": []
+}

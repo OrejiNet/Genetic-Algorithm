@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.35906.104 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GeneticAlgorithm", "GeneticAlgorithm\GeneticAlgorithm.csproj", "{4838CDEE-EE3A-44DD-9B00-3888881BA76D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GeneticAlgorithmFramework", "GeneticAlgorithmFramework\GeneticAlgorithmFramework.csproj", "{003C6BF8-EAF8-476D-BB29-72581EB3FAAC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4838CDEE-EE3A-44DD-9B00-3888881BA76D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4838CDEE-EE3A-44DD-9B00-3888881BA76D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4838CDEE-EE3A-44DD-9B00-3888881BA76D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4838CDEE-EE3A-44DD-9B00-3888881BA76D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{003C6BF8-EAF8-476D-BB29-72581EB3FAAC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{003C6BF8-EAF8-476D-BB29-72581EB3FAAC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{003C6BF8-EAF8-476D-BB29-72581EB3FAAC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{003C6BF8-EAF8-476D-BB29-72581EB3FAAC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A7D75A3E-9D69-4FCC-ACA9-E3B217BC42C5}
+	EndGlobalSection
+EndGlobal
